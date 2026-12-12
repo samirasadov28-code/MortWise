@@ -103,6 +103,17 @@ export default function AffordabilityCalculator({
           {t('aff.title')}
         </h3>
         <p className="text-xs sm:text-sm text-[#6b7a8a] mt-1">{t('aff.subtitle')}</p>
+        <p className="text-xs text-[#6b7a8a] mt-1">{t('aff.exampleNote')}</p>
+        {cfg.firstTimeBuyerIncomeMultiple !== undefined &&
+          cfg.maxIncomeMultiple !== undefined &&
+          cfg.firstTimeBuyerIncomeMultiple !== cfg.maxIncomeMultiple && (
+            <p className="text-xs text-[#6b7a8a] mt-1">
+              {t('aff.firstTimeBuyerNote', {
+                mover: cfg.maxIncomeMultiple,
+                firstTime: cfg.firstTimeBuyerIncomeMultiple,
+              })}
+            </p>
+          )}
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">

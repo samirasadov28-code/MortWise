@@ -439,6 +439,8 @@ const en = {
   'aff.sectionSubtitle': 'Get a quick affordability estimate before you dive into the full analysis. We apply local lender rules so the number is realistic — not a generic global ratio.',
   'aff.title': 'Affordability check',
   'aff.subtitle': 'Income, deposit and lender rules — combined into a realistic max purchase price.',
+  'aff.exampleNote': 'Pre-filled with an example - change any figure to see your own estimate.',
+  'aff.firstTimeBuyerNote': 'This quick check uses the {mover}x income cap. First-time buyers here can borrow up to {firstTime}x income - the full calculator applies the right cap for your buyer type.',
   'aff.market': 'Market',
   'aff.annualIncome': 'Your annual gross income',
   'aff.coBorrower': 'Co-borrower income (optional)',
