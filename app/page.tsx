@@ -314,6 +314,22 @@ export default function LandingPage() {
         <MarketsCarousel markets={MARKETS_LIST} />
       </section>
 
+      {/* Guides */}
+      <section className="max-w-5xl mx-auto px-6 pb-12 sm:pb-16">
+        <h2 className="text-xl sm:text-2xl font-bold text-[#2a2520] text-center mb-6 sm:mb-8">Mortgage guides</h2>
+        <div className="bg-white border border-[#e8e3dc] rounded-xl p-5 sm:p-6 text-center">
+          <Link
+            href="/guides/mortgage-cashback-vs-lower-rate"
+            className="text-base sm:text-lg font-semibold text-[#4a7c96] hover:text-[#3a6a82] underline"
+          >
+            Mortgage cashback vs a lower rate: which is cheaper?
+          </Link>
+          <p className="text-sm text-[#6b7a8a] mt-2">
+            A worked example and break-even rule for comparing 2% cashback with a lower fixed rate in Ireland.
+          </p>
+        </div>
+      </section>
+
       {/* ModeLoop other products — prominent bottom CTA */}
       <section className="border-t border-[#e8e3dc] bg-white py-10 sm:py-14">
         <div className="max-w-5xl mx-auto px-6 flex flex-col items-center gap-4 text-center">
