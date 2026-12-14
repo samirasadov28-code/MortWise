@@ -18,5 +18,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.9,
     },
+    {
+      url: `${SITE_URL}/guides/mortgage-cashback-vs-lower-rate`,
+      lastModified: '2026-12-14',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
   ];
 }
