@@ -123,6 +123,7 @@ export default function AffordabilityCalculator({
           </label>
           <div className="relative">
             <select
+              aria-label={t('aff.market')}
               value={market}
               onChange={(e) => setMarket(e.target.value as MarketCode)}
               className={`${inputClass} pl-9`}
@@ -216,6 +217,7 @@ export default function AffordabilityCalculator({
             {t('aff.rate')} <span className="text-[#6b7a8a]/70">(% p.a.)</span>
           </label>
           <input
+            aria-label={t('aff.rate')}
             type="number"
             value={ratePct}
             onChange={(e) => setRatePct(Math.max(0, Math.min(20, Number(e.target.value) || 0)))}
@@ -231,6 +233,7 @@ export default function AffordabilityCalculator({
             {t('aff.term')} <span className="text-[#6b7a8a]/70">(years)</span>
           </label>
           <input
+            aria-label={t('aff.term')}
             type="number"
             value={termYears}
             onChange={(e) => setTermYears(Math.max(5, Math.min(40, Number(e.target.value) || 0)))}
